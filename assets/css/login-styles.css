@@ -1,0 +1,133 @@
+/* Modern Login Styles for WordPress */
+
+body.login {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: #f0f2f5; /* Default fallback */
+}
+
+#login {
+    padding: 0 !important;
+    width: 350px !important;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+.login h1 {
+    margin: 40px 0 0 0 !important;
+}
+
+.login h1 a {
+    width: 80px !important;
+    height: 80px !important;
+    background-size: contain !important;
+    transition: transform 0.3s ease;
+}
+
+.login h1 a:hover {
+    transform: scale(1.05);
+}
+
+.login form {
+    margin-top: 20px !important;
+    margin-left: 0 !important;
+    padding: 26px 24px 34px !important;
+    font-weight: 400;
+    overflow: hidden;
+    background: #fff !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.login label {
+    font-size: 14px;
+    color: #4a5568;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.login .input, 
+.login input[type="text"], 
+.login input[type="search"], 
+.login input[type="radio"], 
+.login input[type="tel"], 
+.login input[type="time"], 
+.login input[type="url"], 
+.login input[type="week"], 
+.login input[type="password"], 
+.login input[type="checkbox"], 
+.login input[type="email"], 
+.login input[type="number"], 
+.login input[type="datetime"], 
+.login input[type="datetime-local"], 
+.login input[type="date"], 
+.login input[type="month"], 
+.login select, 
+.login textarea {
+    border-radius: 8px !important;
+    border: 1px solid #e2e8f0 !important;
+    padding: 10px 15px !important;
+    font-size: 16px !important;
+    background-color: #f8fafc !important;
+    box-shadow: none !important;
+    transition: all 0.2s ease;
+}
+
+.login .input:focus {
+    border-color: #3182ce !important;
+    background-color: #fff !important;
+    box-shadow: 0 0 0 3px rgba(49, 130, 206, 0.1) !important;
+}
+
+.login .wp-pwd {
+    margin-bottom: 20px;
+}
+
+.login .forgetmenot {
+    margin-bottom: 10px !important;
+}
+
+.wp-core-ui .button-primary {
+    width: 100%;
+    height: 48px !important;
+    line-height: 48px !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    border-radius: 8px !important;
+    margin-top: 10px !important;
+    float: none !important;
+}
+
+.login #nav, 
+.login #backtoblog {
+    text-align: center !important;
+    margin: 24px 0 0 !important;
+    padding: 0 0 24px !important;
+}
+
+.login #nav a, 
+.login #backtoblog a {
+    color: #718096 !important;
+    font-size: 13px !important;
+    text-decoration: none !important;
+    transition: color 0.2s ease;
+}
+
+.login #nav a:hover, 
+.login #backtoblog a:hover {
+    color: #2d3748 !important;
+}
+
+.login .message, 
+.login .success, 
+.login #login_error {
+    border-left: 4px solid #3182ce !important;
+    background: #ebf8ff !important;
+    box-shadow: none !important;
+    border-radius: 8px !important;
+    margin-bottom: 20px !important;
+}
